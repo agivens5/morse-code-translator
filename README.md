@@ -1,2 +1,2 @@
 # morse-code-translator
-Java program that converts English text to Morse code and binary.
+Java application that converts English text into Morse code and binary using ASCII encoding and file I/O.
