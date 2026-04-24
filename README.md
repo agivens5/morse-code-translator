@@ -1,26 +1,21 @@
 # Morse Code Translator
 
-This project is a Java program that converts English text into Morse code and binary representations.
-
 ## Overview
-
-The application reads characters from a text file and translates each character into its corresponding Morse code and binary value using ASCII encoding. This project demonstrates file handling, string manipulation, and character processing in Java.
+This is a Java application that translates English text into Morse code and binary.
 
 ## Features
-
-- Reads text input from files
-- Converts English characters to Morse code
-- Converts characters to binary using ASCII encoding
-- Demonstrates basic file I/O operations
-- Uses string manipulation to process characters efficiently
+- Converts text input into Morse code
+- Supports binary translation using ASCII
+- Reads input from files
 
 ## Technologies Used
-
 - Java
-- File I/O
-- ASCII Encoding
-- String Manipulation
+- ASCII encoding
 
-## Purpose
+## How to Run
+1. Compile the program
+2. Run the main file
+3. Input text to translate
 
-This project was developed as part of coursework at Towson University to practice Java programming concepts such as file processing, character encoding, and algorithmic problem solving.
+## Author
+Armani Givens
